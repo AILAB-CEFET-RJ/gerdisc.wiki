@@ -4,4 +4,6 @@ This version includes initial releases of backend with authorization implemented
 
 ### closed issues:
 1. [#1](../issues/6)
+1. [#2](../issues/2)
+1. [#2](../issues/1)
 
