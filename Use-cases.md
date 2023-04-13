@@ -1,4 +1,5 @@
-The system´s use cases:
+The system's use cases:
+
 |Ator           | Caso de Uso  | |
 |:------------|:------------|:------------------------:|
 |Coordenador| CRUD de Usuarios| |
@@ -12,5 +13,7 @@ The system´s use cases:
 |Coordenador| Adicionar disciplinas cursadas| |
 |Coordenador| Adicionar proficiência| |
 |Coordenador| CRUD Entidades via CSV| |
-|Sistema| Mandar email de notificação| |
-|Sistema| Gerar relatórios| |
+|Coordenador| Obter relatório de alunos e datas de qualificação| |
+|Coordenador| Gerar relatório de alunos e datas de defesa| |
+|Coordenador| Gerar relatório  de alunos e exames de proficiência| |
+|Estudante| Receber Notificação de aproximação de data relevante | |
