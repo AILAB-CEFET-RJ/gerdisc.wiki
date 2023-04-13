@@ -1,8 +1,8 @@
 The system´s use cases:
-|Ator           | Caso de Uso      | Regra de Negocio |
-|:------------:|:------------:|:------------------------:|
-|Coordenador| CRUD de Usuarios| Cada Usuario tem um perfil|
-|Coordenador| CRUD de Estudantes| Cada Estudante|
+|Ator           | Caso de Uso  | |
+|:------------|:------------|:------------------------:|
+|Coordenador| CRUD de Usuarios| |
+|Coordenador| CRUD de Estudantes| |
 |Coordenador| CRUD de Professores| |
 |Coordenador| CRUD de Orientador Externo| |
 |Coordenador| CRUD de Dissertações| |
