@@ -28,6 +28,7 @@ A aplicação segue uma hierarquia de pastas estruturada. Aqui está uma visão 
 ## Principais Componentes
 
 ### Controllers
+Os controladores de API são responsáveis por receber as requisições HTTP e retornar as respostas adequadas. Cada controlador é responsável por lidar com as operações relacionadas a uma entidade específica, como CRUD (criar, ler, atualizar, excluir) e outras operações personalizadas. Eles se comunicam com os serviços correspondentes para executar as operações necessárias nos dados.
 A pasta `Controllers` contém controladores de API responsáveis por lidar com as requisições e respostas HTTP para cada entidade. Aqui está um exemplo dos controladores disponíveis:
 
 - CourseController
@@ -40,31 +41,30 @@ A pasta `Controllers` contém controladores de API responsáveis por lidar com a
 - UserController
 
 ### Infrastructure
-A pasta `Infrastructure` contém vários componentes relacionados à infraestrutura, incluindo extensões, jobs, repositórios e validações. Alguns componentes importantes são:
-
-- Extensions: Contém métodos de extensão e utilidades utilizados em toda a aplicação.
-- Jobs: Contém jobs em segundo plano implementados usando o Hangfire, como StudentsFinishing, que é executado diariamente para enviar e-mails aos alunos que estão concluindo seus cursos.
-- Repositories: Contém repositórios de acesso a dados para cada entidade, implementando o padrão de repositório para interagir com o banco de dados.
-- Validations: Contém atributos de validação personalizados usados para validar entradas, como `ValidCpfAttribute` e `ValidEmailAttribute`.
+A pasta `Infrastructure` contém diversos componentes essenciais para o funcionamento da aplicação.
+- Extensions: Essa pasta contém métodos de extensão e utilidades que são usados em toda a aplicação para adicionar funcionalidades extras, lidar com conversões de tipos, formatações de data, manipulação de strings e muito mais.
+- Jobs: A pasta `Jobs` contém os jobs em segundo plano implementados utilizando o Hangfire. Esses jobs são responsáveis por executar tarefas agendadas ou em intervalos regulares. No exemplo mencionado, o job StudentsFinishing é executado diariamente para enviar e-mails aos alunos que estão concluindo seus cursos. Esses jobs podem ser configurados para executar em um servidor separado ou dentro da própria aplicação.
+- Repositories: A pasta `Repositories` contém os repositórios de acesso a dados para cada entidade. Os repositórios são responsáveis por interagir com o banco de dados e realizar operações de consulta e persistência de dados. Eles implementam o padrão de repositório, abstraindo os detalhes do acesso ao banco de dados e fornecendo uma interface comum para a camada de serviços.
+- Validations: A pasta `Validations` contém atributos de validação personalizados que são utilizados para validar as entradas recebidas pela aplicação. Por exemplo, os atributos `ValidCpfAttribute` e `ValidEmailAttribute` podem ser aplicados a propriedades em modelos de dados para garantir que o CPF e o e-mail estejam em um formato válido antes de serem persistidos no banco de dados.
 
 ### Migrations
-A pasta `Migrations` contém os arquivos de migração do banco de dados do Entity Framework. Esses arquivos são gerados automaticamente e refletem as alterações no modelo de banco de dados ao longo do tempo.
+A pasta `Migrations` contém os arquivos de migração do banco de dados do Entity Framework. As migrações são usadas para refletir as alterações no modelo de banco de dados ao longo do tempo, permitindo a evolução do esquema do banco de dados de forma controlada. Cada migração representa uma etapa no histórico de alterações do banco de dados e é responsável por atualizar ou reverter o esquema do banco de dados para corresponder à versão atual do aplicativo.
 
 ### Models
-A pasta `Models` contém os objetos de transferência de dados (DTOs), entidades, enums e mappers.
+A pasta `Models` contém diferentes tipos de classes que são usadas para representar os dados na aplicação.
 
-- DTOs: Contém classes que representam os dados transferidos entre a API e o cliente.
-- Entities: Contém as entidades do domínio que representam as tabelas do banco de dados.
-- Enums: Contém enums utilizados na aplicação.
-- Mapper: Contém mappers que fazem a conversão entre DTOs e entidades.
+- DTOs: Os objetos de transferência de dados (DTOs) são classes que representam os dados transferidos entre a API e o cliente. Eles geralmente contêm apenas as propriedades relevantes para a comunicação e podem ser mapeados a partir das entidades do banco de dados.
+- Entities: As entidades representam as tabelas do banco de dados e são mapeadas para classes no código. Elas contêm propriedades que correspondem aos campos da tabela e podem ter relacionamentos com outras entidades.
+- Enums: Enums são usados para representar valores fixos que podem ser atribuídos a propriedades em entidades ou DTOs. Por exemplo, um enum pode representar os diferentes status de um projeto ou o tipo de usuário.
+- Mapper: Mappers: Os mappers são responsáveis por converter objetos DTO em entidades e vice-versa. Eles facilitam a transferência de dados entre as camadas da aplicação, abstraindo a lógica de mapeamento e simplificando o código.
 
 ### Services
-A pasta `Services` contém os serviços que implementam a lógica de negócio da aplicação. Cada serviço corresponde a uma entidade e fornece métodos para realizar operações relacionadas a essa entidade. Os serviços podem depender dos repositórios para acessar os dados e podem ser injetados em controladores ou outros componentes da aplicação.
+Os serviços são responsáveis por implementar a lógica de negócio da aplicação. Eles contêm métodos para realizar operações relacionadas a uma entidade específica, como criação, leitura, atualização e exclusão de registros. Os serviços podem depender dos repositórios para acessar os dados do banco de dados e podem ser injetados em controllers da aplicação.
 
 - Interfaces: Contém interfaces dos serviços para facilitar a injeção de dependência.
 
 ### Settings
-A pasta `Settings` contém as configurações da aplicação. Os arquivos de configuração fornecem valores que podem ser ajustados para diferentes ambientes, como desenvolvimento, teste e produção.
+A pasta `Settings` contém as configurações da aplicação. Os arquivos de configuração, como `appsettings.json`, fornecem valores que podem ser ajustados para diferentes ambientes, como desenvolvimento, teste e produção. Essas configurações incluem informações como a conexão com o banco de dados, chaves de API, configurações de autenticação, etc. Separar as configurações em arquivos externos permite que a aplicação seja configurada de forma flexível e evita que informações sensíveis sejam armazenadas no código fonte.
 
 ## Fluxo de Desenvolvimento
 Para trabalhar efetivamente neste projeto, siga estas etapas:
