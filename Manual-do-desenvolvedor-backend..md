@@ -107,6 +107,12 @@ subgraph Infrastructure
     I[Jobs]
 end
 
+subgraph Models
+    K[Mappers]
+
+    B --> H
+end
+
 subgraph Hangfire
     L[Background Jobs]
 end
