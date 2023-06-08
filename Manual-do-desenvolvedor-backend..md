@@ -109,8 +109,13 @@ end
 
 subgraph Models
     K[Mappers]
+    H[Validations]
 
-    B --> K
+    A -->|DTO| H
+    B -->|DTO| K
+    B -->|Entity| K
+    K -.->|DTO| B
+    K -.->|Entity| B
 end
 
 subgraph Hangfire
