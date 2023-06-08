@@ -79,3 +79,43 @@ Para trabalhar efetivamente neste projeto, siga estas etapas:
 1. Implante a aplicação em um ambiente adequado, seguindo as melhores práticas de implantação.
 1. Monitore e mantenha a aplicação em produção, garantindo sua estabilidade e desempenho.
 1. Documente suas alterações e atualizações na base de código, incluindo comentários, mensagens de commit e descrições de pull requests.
+
+
+
+```
+graph LR
+
+subgraph Controllers
+    A[Controllers]
+end
+
+subgraph Services
+    A --> B(Services)
+end
+
+subgraph Infrastructure
+    B -->|Use| C(Repositories)
+    C --> D(PostgreSQL)
+    J[Email Provider]
+    I[Jobs]
+end
+
+subgraph Hangfire
+    L[Background Jobs]
+end
+
+subgraph Models
+    G[DTOs]
+    H[Entities]
+    K[Mapper]
+
+    B --> G
+    B --> H
+    B --> K
+end
+
+I --> B
+L --> I
+B --> J
+
+```
