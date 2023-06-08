@@ -84,12 +84,20 @@ Para trabalhar efetivamente neste projeto, siga estas etapas:
 ```mermaid
 graph LR
 
+style A fill:#F9F4F3, stroke:#E87665, stroke-width:2px, rounded: true;
+style B fill:#FCF7F3, stroke:#F5A76E, stroke-width:2px, rounded: true;
+style C fill:#F6FBF3, stroke:#9BC271, stroke-width:2px, rounded: true;
+style D fill:#F3F7FC, stroke:#6DA0C2, stroke-width:2px, rounded: true;
+style J fill:#F3F7FC, stroke:#6DA0C2, stroke-width:2px, rounded: true;
+style I fill:#F3F7FC, stroke:#6DA0C2, stroke-width:2px, rounded: true;
+style L fill:#F3F7FC, stroke:#6DA0C2, stroke-width:2px, rounded: true;
+
 subgraph Controllers
     A[Controllers]
 end
 
 subgraph Services
-    A -->|DTO| B(Services)
+    A -->|DTO| B(Services) 
 end
 
 subgraph Infrastructure
@@ -107,5 +115,6 @@ I -->|Entity| C
 I -->|DTO| J
 L --> I
 B -->|DTO| J
+
 
 ```
