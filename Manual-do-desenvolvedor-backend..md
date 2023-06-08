@@ -82,7 +82,6 @@ Para trabalhar efetivamente neste projeto, siga estas etapas:
 
 
 
-```
 graph LR
 
 subgraph Controllers
@@ -117,5 +116,3 @@ end
 I --> B
 L --> I
 B --> J
-
-```
