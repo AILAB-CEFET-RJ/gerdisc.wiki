@@ -108,7 +108,7 @@ subgraph Infrastructure
     I[Jobs]
 end
 
-subgraph Hangfire
+subgraph Startup
     L[Background Jobs]
 end
 
