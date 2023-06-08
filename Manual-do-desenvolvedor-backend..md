@@ -103,16 +103,6 @@ subgraph Hangfire
     L[Background Jobs]
 end
 
-subgraph Models
-    G[DTOs]
-    H[Entities]
-    K[Mapper]
-
-    B --> G
-    B --> H
-    B --> K
-end
-
 I --> B
 L --> I
 B --> J
