@@ -102,9 +102,14 @@ end
 
 subgraph Infrastructure
     B -->|Entity| C(Repositories)
+    B -->|Query| C
     C --> D(PostgreSQL)
     J[Email Provider]
     I[Jobs]
+end
+
+subgraph Hangfire
+    L[Background Jobs]
 end
 
 subgraph Models
@@ -118,12 +123,7 @@ subgraph Models
     K -.->|Entity| B
 end
 
-subgraph Hangfire
-    L[Background Jobs]
-end
-
-I -->|Entity| C
-I -->|DTO| J
+I -->|DTO| B
 L --> I
 B -->|DTO| J
 
