@@ -81,7 +81,7 @@ Para trabalhar efetivamente neste projeto, siga estas etapas:
 1. Documente suas alterações e atualizações na base de código, incluindo comentários, mensagens de commit e descrições de pull requests.
 
 
-
+```
 graph LR
 
 subgraph Controllers
@@ -116,3 +116,4 @@ end
 I --> B
 L --> I
 B --> J
+```
