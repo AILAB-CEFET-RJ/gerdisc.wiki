@@ -89,11 +89,11 @@ subgraph Controllers
 end
 
 subgraph Services
-    A --> B(Services)
+    A -->|DTO| B(Services)
 end
 
 subgraph Infrastructure
-    B -->|Use| C(Repositories)
+    B -->|Entity| C(Repositories)
     C --> D(PostgreSQL)
     J[Email Provider]
     I[Jobs]
@@ -103,7 +103,9 @@ subgraph Hangfire
     L[Background Jobs]
 end
 
-I --> B
+I -->|Entity| C
+I -->|DTO| J
 L --> I
-B --> J
+B -->|DTO| J
+
 ```
