@@ -1,5 +1,5 @@
-# Manual do Desenvolvedor: Aplicação ASP.NET Core com Entity Framework e PostgreSQL
-Este manual do desenvolvedor fornece uma visão geral da estrutura de pastas e principais componentes de uma aplicação ASP.NET Core que utiliza o Entity Framework (EF) e o PostgreSQL como banco de dados. A aplicação é uma API REST que gerencia alunos, professores, cursos e projetos de um programa de pós-graduação. A autenticação e autorização são baseadas em JSON Web Tokens (JWT) e roles. A aplicação também inclui jobs diários para enviar e-mails aos alunos que estão concluindo seus cursos.
+# Manual do Desenvolvedor: Aplicação .NET Core com Entity Framework e PostgreSQL
+Este manual do desenvolvedor fornece uma visão geral da estrutura de pastas e principais componentes de uma aplicação .NET Core que utiliza o Entity Framework (EF) e o PostgreSQL como banco de dados. A aplicação é uma API REST que gerencia alunos, professores, cursos e projetos de um programa de pós-graduação. A autenticação e autorização são baseadas em JSON Web Tokens (JWT) e roles. A aplicação também inclui jobs diários para enviar e-mails aos alunos que estão concluindo seus cursos.
 
 ## Estrutura de Pastas
 A aplicação segue uma hierarquia de pastas estruturada. Aqui está uma visão geral das principais pastas e arquivos:
@@ -70,7 +70,7 @@ A pasta `Settings` contém as configurações da aplicação. Os arquivos de con
 Para trabalhar efetivamente neste projeto, siga estas etapas:
 
 1. Clone o repositório do projeto.
-1. Certifique-se de ter as dependências necessárias instaladas: ASP.NET Core SDK, PostgreSQL, Docker, etc.
+1. Certifique-se de ter as dependências necessárias instaladas: .NET Core SDK, PostgreSQL, Docker, etc.
 1. Revise a base de código existente e entenda a estrutura de pastas e os principais componentes.
 1. Faça quaisquer alterações ou adições necessárias à base de código existente para implementar novos recursos ou corrigir problemas.
 1. Teste suas alterações localmente, garantindo que a funcionalidade existente permaneça intacta.
