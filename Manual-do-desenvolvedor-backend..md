@@ -123,7 +123,8 @@ subgraph Models
     K -.->|Entity| B
 end
 
-I -->|DTO| B
+I -->|DTO| C
+I -->|DTO| J
 L --> I
 B -->|DTO| J
 
