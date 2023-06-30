@@ -75,14 +75,14 @@ O aplicativo acadêmico oferece uma opção para consultar todas as dissertaçõ
 
 > A consulta de dissertações e extensões está disponível na tela inicial, permitindo que você visualize todos os registros existentes independentemente dos estudantes associados.
 
-## 5. Gerenciando Professores
+# 5. Gerenciando Professores
 Nesta seção, você aprenderá como gerenciar os professores do programa de pós-graduação. O aplicativo acadêmico oferece ferramentas para adicionar novos professores, atualizar suas informações e visualizar seus perfis. Para realizar o gerenciamento, é necessário fazer login com as credenciais de coordenador.
 
 imagem
 
 > Painel Principal após login como administrador.
 
-### 5.1 Adicionando um Professor
+## 5.1 Adicionando um Professor
 Para adicionar um novo professor ao sistema, siga as etapas abaixo:
 * No painel principal, clique na seção "Professores".
 * Procure o botão "Novo Professor" e clique nele.
@@ -95,7 +95,7 @@ imagem
 imagem
 > Preencha o formulário de adição de professor com as informações solicitadas.
 
-### 5.2 Visualize o Perfil dos Professores
+## 5.2 Visualize o Perfil dos Professores
 O aplicativo acadêmico oferece a visualização do perfil de cada professor, fornecendo informações detalhadas sobre sua área de atuação, projetos supervisionados e outras informações relevantes. Para visualizar o perfil de um professor, siga estas etapas:
 * Vá para a seção "Professores".
 * Localize o professor cujo perfil você deseja visualizar e selecione-o.
@@ -107,7 +107,7 @@ imagem
 imagem
 > Página de visualização do perfil do professor.
 
-### 5.3 Editando Informações do Professor
+## 5.3 Editando Informações do Professor
 Caso seja necessário atualizar as informações de um professor já registrado no sistema, siga os passos abaixo:
 * No painel principal,
 
@@ -120,13 +120,13 @@ Caso seja necessário atualizar as informações de um professor já registrado 
 imagem
 > Na página de visualização do perfil do professor, localização do botão "Editar".
 
-## 6. Gerenciando Projetos
+# 6. Gerenciando Projetos
 Nesta seção, você aprenderá como gerenciar os projetos de pesquisa do programa de pós-graduação. O aplicativo acadêmico oferece ferramentas para adicionar novos projetos, editar suas informações e visualizar detalhes de cada projeto. Para realizar o gerenciamento, é necessário fazer login com as credenciais de coordenador.
 
 imagem
 > Painel Principal após login como administrador.
 
-### 6.1 Adicionando um Projeto
+## 6.1 Adicionando um Projeto
 Para adicionar um novo projeto ao sistema, siga as etapas abaixo:
 * No painel principal, clique na seção "Projetos".
 * Procure o botão "Novo Projeto" e clique nele.
@@ -139,7 +139,7 @@ imagem
 imagem
 > Preencha o formulário de adição de projeto com as informações solicitadas.
 
-### 6.2 Visualize os Detalhes do Projeto
+## 6.2 Visualize os Detalhes do Projeto
 O aplicativo acadêmico permite visualizar os detalhes de cada projeto, fornecendo informações como título, descrição, professor responsável e membros da equipe. Para visualizar os detalhes de um projeto, siga estas etapas:
 * Vá para a seção "Projetos".
 * Localize o projeto cujos detalhes você deseja visualizar e selecione-o.
@@ -151,7 +151,7 @@ imagem
 imagem
 > Página de visualização dos detalhes do projeto.
 
-### 6.3 Editando Informações do Projeto
+## 6.3 Editando Informações do Projeto
 Caso seja necessário atualizar as informações de um projeto já registrado no sistema, siga os passos abaixo:
 * No painel principal, clique na seção "Projetos".
 * Localize o projeto cujas informações você deseja editar e selecione-o.
