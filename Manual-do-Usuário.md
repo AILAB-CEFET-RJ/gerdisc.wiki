@@ -104,7 +104,7 @@ O aplicativo acadêmico oferece a visualização do perfil de cada professor, fo
 imagem
 > Página de listagem de professores, onde se pode selecionar um professor para visualizar seu perfil.
 
-![WhatsApp Image 2023-05-24 at 23 14 04 (1)](https://github.com/MLRG-CEFET-RJ/gerdisc/assets/66573166/746d3ad5-aa12-4619-9e87-31b01a98f9fd)
+imagem
 > Página de visualização do perfil do professor.
 
 ### 5.3 Editando Informações do Professor
