@@ -23,14 +23,12 @@ Para começar a utilizar o aplicativo, é necessário realizar o login no sistem
 
 4. Após o login, você será redirecionado para o painel principal do aplicativo, onde poderá começar a utilizar todas as funcionalidades disponíveis.
 
-> É importante manter suas credenciais de acesso em segurança e não compartilhá-las com terceiros.
+É importante manter suas credenciais de acesso em segurança e não compartilhá-las com terceiros.
 
 ![image](https://github.com/MLRG-CEFET-RJ/gerdisc/assets/66573166/05b20cb3-6a52-4c1d-89b0-ca05a0ae41d4)
 > Tela de Login
 
-Agora que você concluiu os primeiros passos, está pronto para explorar todas as funcionalidades do aplicativo acadêmico de gerenciamento do programa de
-
- pós-graduação. Continue lendo este manual para aprender sobre a gestão de estudantes, dissertações, projetos de pesquisa, extensões universitárias e outros recursos oferecidos pelo aplicativo.
+Agora que você concluiu os primeiros passos, está pronto para explorar todas as funcionalidades do aplicativo acadêmico de gerenciamento do programa de pós-graduação. Continue lendo este manual para aprender sobre a gestão de estudantes, dissertações, projetos de pesquisa, professores orientadores e outros recursos oferecidos pelo aplicativo.
 
 
 # 3. Gerenciando Estudantes
