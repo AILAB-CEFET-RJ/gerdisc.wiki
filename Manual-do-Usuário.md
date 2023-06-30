@@ -1,6 +1,36 @@
 # 1. Introdução
 
+Bem-vindo ao aplicativo acadêmico de gerenciamento do programa de pós-graduação! Este manual foi criado para ajudá-lo a compreender e utilizar todas as funcionalidades desta aplicação desenvolvida com tecnologia React. O aplicativo foi projetado para facilitar a gestão de estudantes, dissertações, projetos de pesquisa, extensões universitárias e outros recursos acadêmicos.
+
+## 1.1 Visão Geral
+O objetivo principal deste aplicativo é proporcionar uma plataforma intuitiva e eficiente para o gerenciamento das atividades relacionadas ao programa de pós-graduação. Com o aplicativo, você pode adicionar, visualizar, editar e excluir informações sobre estudantes, dissertações, projetos de pesquisa, extensões universitárias e muito mais.
+
+## 1.2 Requisitos
+Para utilizar este aplicativo, é necessário ter um navegador web moderno instalado em seu computador. Recomendamos a utilização das versões mais atualizadas dos navegadores Chrome, Firefox, Safari ou Edge para uma experiência otimizada.
+
 # 2. Primeiros Passos
+
+Nesta seção, iremos guiá-lo pelos primeiros passos no aplicativo acadêmico.
+6. O aplicativo estará disponível em seu navegador no endereço `https://spica.eic.cefet-rj.br/gerdisc/`.
+
+## 2.1 Login no Sistema
+Para começar a utilizar o aplicativo, é necessário realizar o login no sistema com as credenciais de acesso fornecidas pelo administrador do programa de pós-graduação.
+
+1. Abra o seu navegador e acesse o endereço `https://spica.eic.cefet-rj.br/gerdisc/`.
+
+2. Na página inicial, clique na opção "Login" para acessar a página de autenticação.
+
+3. Insira o seu nome de usuário e senha nos campos fornecidos.
+
+4. Clique no botão "Entrar" para efetuar o login no sistema.
+
+5. Após o login, você será redirecionado para o painel principal do aplicativo, onde poderá começar a utilizar todas as funcionalidades disponíveis.
+
+> É importante manter suas credenciais de acesso em segurança e não compartilhá-las com terceiros.
+
+Agora que você concluiu os primeiros passos, está pronto para explorar todas as funcionalidades do aplicativo acadêmico de gerenciamento do programa de
+
+ pós-graduação. Continue lendo este manual para aprender sobre a gestão de estudantes, dissertações, projetos de pesquisa, extensões universitárias e outros recursos oferecidos pelo aplicativo.
 
 
 # 3. Gerenciando Estudantes
