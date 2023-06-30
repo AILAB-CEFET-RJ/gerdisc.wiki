@@ -45,7 +45,7 @@ Caso seja necessário atualizar as informações de um estudante já registrado 
 ![23](https://github.com/MLRG-CEFET-RJ/gerdisc/assets/66573166/1983b8df-1b69-4edd-933b-0c0c518bf629)
 > Na página de visualização do perfil de estudante, localização do botão "Editar".
 
-# 3.4 Adicionando Dissertações para um Estudante
+## 3.4 Adicionando Dissertações para um Estudante
 O aplicativo acadêmico permite adicionar dissertações para estudantes específicos. Para adicionar uma dissertação a um estudante, siga as etapas abaixo:
 
 * No painel principal, clique na seção "Estudantes".
@@ -56,7 +56,7 @@ O aplicativo acadêmico permite adicionar dissertações para estudantes especí
 
 > Lembre-se de que o botão "Adicionar Dissertação" só estará visível na página de detalhes do estudante, onde você pode adicionar dissertações específicas para cada aluno.
 
-# 3.5 Adicionando Extensões para um Estudante
+## 3.5 Adicionando Extensões para um Estudante
 Da mesma forma que é possível adicionar dissertações a um estudante específico, o aplicativo acadêmico também permite adicionar extensões para alunos. Para adicionar uma extensão a um estudante, siga as etapas abaixo:
 
 * No painel principal, clique na seção "Estudantes".
