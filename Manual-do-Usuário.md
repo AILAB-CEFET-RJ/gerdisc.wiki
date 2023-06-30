@@ -253,31 +253,22 @@ O Swagger fornece uma interface interativa que permite explorar e testar as dife
 
 Para acessar o Swagger, siga as etapas abaixo:
 
-1. Abra o navegador da web e digite o endereço do aplicativo acadêmico.
-
-2. Na barra de URL, adicione "/swagger" ao final do endereço do aplicativo. Por exemplo: "http://www.exemplo.com/swagger".
-
-3. Pressione Enter para carregar a página do Swagger.
+* Abra o navegador da web e digite o endereço do aplicativo acadêmico.
+* Na barra de URL, adicione "/swagger" ao final do endereço do aplicativo. Por exemplo: "http://www.exemplo.com/swagger".
+* Pressione Enter para carregar a página do Swagger.
 
 ## 9.2 Autenticação no Swagger
 
 Para utilizar as funcionalidades do Swagger e testar as operações disponíveis, é necessário se autenticar. Siga as etapas abaixo para realizar a autenticação no Swagger:
 
-1. Na página do Swagger, clique no botão "Authorize" ou "Autenticar" no canto superior direito da tela.
-
-2. Será exibido um campo para inserir o token de autenticação.
-
-3. No aplicativo acadêmico, faça login com suas credenciais de usuário.
-
-4. Após o login bem-sucedido, acesse as configurações do seu perfil ou conta.
-
-5. Procure a seção de "Token de Autenticação" ou similar.
-
-6. Copie o token de autenticação fornecido.
-
-7. Volte à página do Swagger e cole o token no campo de autenticação.
-
-8. Clique no botão "Authorize" ou "Autenticar" para confirmar a autenticação.
+* Na página do Swagger, clique no botão "Authorize" ou "Autenticar" no canto superior direito da tela.
+* Será exibido um campo para inserir o token de autenticação.
+* No aplicativo acadêmico, faça login com suas credenciais de usuário.
+* Após o login bem-sucedido, acesse as configurações do seu perfil ou conta.
+* Procure a seção de "Token de Autenticação" ou similar.
+* Copie o token de autenticação fornecido.
+* Volte à página do Swagger e cole o token no campo de autenticação.
+* Clique no botão "Authorize" ou "Autenticar" para confirmar a autenticação.
 
 Após a autenticação bem-sucedida, você terá acesso às operações disponíveis no Swagger e poderá testá-las de forma interativa.
 
@@ -297,15 +288,11 @@ Utilize o Swagger como uma ferramenta poderosa para realizar ações avançadas,
 
 Depois de autenticado no Swagger, você pode realizar consultas para obter informações específicas do aplicativo acadêmico. Siga as etapas abaixo para fazer uma consulta:
 
-1. Navegue pela documentação do Swagger e encontre o endpoint relevante para a informação que deseja consultar. Por exemplo, se deseja obter a lista de estudantes, procure o endpoint relacionado a estudantes.
-
-2. Clique no endpoint para expandir seus detalhes. Você verá os parâmetros necessários para fazer a consulta.
-
-3. Preencha os parâmetros necessários, como filtros, IDs ou outras informações relevantes para a consulta.
-
-4. Clique no botão "Try it out" ou "Testar" para enviar a solicitação de consulta.
-
-5. Observe a resposta retornada na seção de "Response" ou "Resposta". A resposta conterá os dados solicitados ou uma mensagem de erro, caso ocorra algum problema.
+* Navegue pela documentação do Swagger e encontre o endpoint relevante para a informação que deseja consultar. Por exemplo, se deseja obter a lista de estudantes, procure o endpoint relacionado a estudantes.
+* Clique no endpoint para expandir seus detalhes. Você verá os parâmetros necessários para fazer a consulta.
+* Preencha os parâmetros necessários, como filtros, IDs ou outras informações relevantes para a consulta.
+* Clique no botão "Try it out" ou "Testar" para enviar a solicitação de consulta.
+* Observe a resposta retornada na seção de "Response" ou "Resposta". A resposta conterá os dados solicitados ou uma mensagem de erro, caso ocorra algum problema.
 
 Você também pode usar o Swagger para testar operações que exigem autenticação ou envio de dados. Basta seguir as mesmas etapas acima, preenchendo os parâmetros necessários e fornecendo os dados relevantes para a operação.
 
