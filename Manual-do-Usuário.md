@@ -34,7 +34,7 @@ Agora que você concluiu os primeiros passos, está pronto para explorar todas a
 # 3. Gerenciando Estudantes
 Nesta seção, você aprenderá como gerenciar os estudantes matriculados no programa de pós-graduação. O aplicativo acadêmico oferece ferramentas para adicionar novos estudantes, editar suas informações, matriculá-los em disciplinas e acompanhar o progresso de cada aluno. Para realizar o gerenciamento, é necessário fazer login com as credenciais de coordenador.
 
-![WhatsApp Image 2023-05-24 at 23 14 03](https://github.com/MLRG-CEFET-RJ/gerdisc/assets/66573166/1b0a40bf-c451-4baa-a5e5-55a337291149)
+![Screenshot 2023-06-30 140622](https://github.com/MLRG-CEFET-RJ/gerdisc/assets/66573166/3cd52641-f103-4f35-9d58-85169605bbff)
 > Painel Principal após login como administrador.
 
 ## 3.1 Adicionando um Estudante
@@ -45,6 +45,7 @@ Para adicionar um novo estudante ao sistema, siga as etapas abaixo:
 * Após preencher todas as informações necessárias, clique em "Salvar" ou "Confirmar" para adicionar o estudante ao sistema.
 
 <img src="https://github.com/MLRG-CEFET-RJ/gerdisc/assets/66573166/2718524d-05ae-4734-8847-69aa9d4da1e1">
+
 > Na seção de estudantes, localização do botão "Novo Estudante". width="640" alt="22"
 
 ![WhatsApp Image 2023-05-24 at 23 14 04](https://github.com/MLRG-CEFET-RJ/gerdisc/assets/66573166/d7b571c5-3a68-421b-97e4-76fbfad66c2e)
@@ -53,7 +54,7 @@ Para adicionar um novo estudante ao sistema, siga as etapas abaixo:
 ## 3.2 Visualize o Perfil dos Estudantes
 O aplicativo acadêmico oferece a visualização do perfil com informações detalhadas de cada estudante. Para isso, siga estas etapas:
 * Vá para a seção "Estudantes".
-* Localize o estudante cujo perfil você deseja visualizar e selecione-o.
+* Localize o estudante cujo perfil você deseja visualizar e selecione a seta para mais opções.
 * Na página de detalhes do estudante, você encontrará informações como nome, endereço, e-mail, número de matrícula, dissertações, projetos e outras informações relevantes.
 
 ![WhatsApp Image 2023-05-24 at 23 14 03 (1)](https://github.com/MLRG-CEFET-RJ/gerdisc/assets/66573166/d871b318-d23c-4443-a7a3-dc1db6d9d262)
@@ -66,9 +67,9 @@ O aplicativo acadêmico oferece a visualização do perfil com informações det
 Caso seja necessário atualizar as informações de um estudante já registrado no sistema, siga os passos abaixo:
 * No painel principal, clique na seção "Estudantes".
 * Localize o estudante cujas informações você deseja editar e selecione-o.
-* Será exibida uma página com os detalhes do estudante. Procure a opção "Editar" ou similar e clique nela.
+* Será exibida uma página com os detalhes do estudante. Procure a opção "Editar Estudante" e clique nela.
 * Faça as alterações necessárias nas informações do estudante, como endereço, e-mail ou número de contato.
-* Após concluir as alterações, clique em "Salvar" ou "Atualizar" para salvar as informações editadas.
+* Após concluir as alterações, clique em "Update" ou "Atualizar" para salvar as informações editadas.
 
 ![23](https://github.com/MLRG-CEFET-RJ/gerdisc/assets/66573166/1983b8df-1b69-4edd-933b-0c0c518bf629)
 > Na página de visualização do perfil de estudante, localização do botão "Editar".
@@ -82,6 +83,7 @@ O aplicativo acadêmico permite adicionar dissertações para estudantes especí
 * Preencha o formulário de adição de dissertação com as informações solicitadas, como título, orientador, resumo e data de defesa.
 * Após preencher todas as informações necessárias, clique em "Salvar" ou "Confirmar" para adicionar a dissertação ao estudante.
 
+![image](https://github.com/MLRG-CEFET-RJ/gerdisc/assets/66573166/27e1df1e-e2e0-4ed2-a082-699e52c69a92)
 > Lembre-se de que o botão "Adicionar Dissertação" só estará visível na página de detalhes do estudante, onde você pode adicionar dissertações específicas para cada aluno.
 
 ## 3.5 Adicionando Extensões para um Estudante
@@ -93,6 +95,7 @@ Da mesma forma que é possível adicionar dissertações a um estudante específ
 * Preencha o formulário de adição de extensão com as informações solicitadas, como título, supervisor, descrição e data de início.
 * Após preencher todas as informações necessárias, clique em "Salvar" ou "Confirmar" para adicionar a extensão ao estudante.
 
+![image](https://github.com/MLRG-CEFET-RJ/gerdisc/assets/66573166/25a0a0da-21c2-4128-8406-ba337398a6da)
 > Assim como na dissertação, o botão "Adicionar Extensão" só estará visível na página de detalhes do estudante, permitindo que você associe extensões específicas a cada aluno.
 
 # 4. Consultando Dissertações e Extensões
