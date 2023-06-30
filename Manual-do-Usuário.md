@@ -192,42 +192,84 @@ Caso seja necessário atualizar as informações de um projeto já registrado no
 imagem
 > Na página de visualização dos detalhes do projeto, localização do botão "Editar".
 
-# 7. Carregando Dados a partir de um CSV
+Peço desculpas pelo equívoco anterior. Vou ajustar o tópico para cobrir a carga de dados separadamente para estudantes e matérias cursadas a partir de arquivos CSV distintos.
 
-O aplicativo acadêmico oferece a funcionalidade de carregar dados de estudantes e matérias cursadas a partir de um arquivo CSV. Essa opção é especialmente útil quando você precisa importar um grande número de registros de uma só vez. Siga as instruções abaixo para utilizar essa funcionalidade:
+# 7. Carregando Dados de Estudantes a partir de um CSV
 
-## 7.1 Preparando o Arquivo CSV
-Antes de carregar os dados, certifique-se de que o arquivo CSV esteja no formato correto e contenha as colunas necessárias. O arquivo CSV deve seguir as seguintes diretrizes:
+O aplicativo acadêmico permite carregar dados de estudantes a partir de um arquivo CSV. Essa funcionalidade é útil quando você precisa importar um grande número de estudantes de uma só vez. Siga as instruções abaixo para utilizar essa funcionalidade:
 
-- Cada linha do arquivo representa um registro de estudante com suas respectivas matérias cursadas.
-- O arquivo deve conter as seguintes colunas: `nome`, `email`, `matricula`, `materias_cursadas`.
+## 7.1 Preparando o Arquivo CSV de Estudantes
+Antes de carregar os dados, certifique-se de que o arquivo CSV de estudantes esteja no formato correto e contenha as colunas necessárias. O arquivo CSV deve seguir as seguintes diretrizes:
+
+- Cada linha do arquivo representa um estudante com suas informações.
+- O arquivo deve conter as seguintes colunas: `nome`, `email`, `matricula` e outras informações relevantes.
 - Os valores devem estar separados por vírgulas.
 
-Aqui está um exemplo de como o arquivo CSV pode ser estruturado:
+Aqui está um exemplo de como o arquivo CSV de estudantes pode ser estruturado:
 
 ```
-nome,email,matricula,materias_cursadas
-João Silva,joao.silva@example.com,123456,Matemática,Química,Física
-Maria Santos,maria.santos@example.com,987654,Português,História
+nome,email,matricula
+João Silva,joao.silva@example.com,123456
+Maria Santos,maria.santos@example.com,987654
 ```
 
-Certifique-se de que seu arquivo CSV esteja no formato adequado antes de prosseguir.
+Certifique-se de que seu arquivo CSV de estudantes esteja no formato adequado antes de prosseguir.
 
-## 7.2 Carregando Dados do CSV
-Para carregar os dados do CSV no aplicativo acadêmico, siga as etapas abaixo:
+## 7.2 Carregando Dados de Estudantes do CSV
+Para carregar os dados de estudantes a partir do CSV, siga as etapas abaixo:
 
 1. No menu principal, clique na opção "Carregar CSV".
 
-2. Será exibida uma página onde você poderá selecionar o arquivo CSV a ser carregado. Clique no botão "Selecionar Arquivo" e escolha o arquivo CSV desejado em seu computador.
+2. Será exibida uma página onde você poderá selecionar o arquivo CSV de estudantes a ser carregado. Clique no botão "Selecionar Arquivo" e escolha o arquivo CSV de estudantes desejado em seu computador.
 
-3. Após selecionar o arquivo, clique no botão "Carregar" para iniciar o processo de importação dos dados.
+3. Após selecionar o arquivo, clique no botão "Carregar" para iniciar o processo de importação dos dados de estudantes.
 
-4. O aplicativo processará o arquivo CSV e importará os registros de estudantes e suas respectivas matérias cursadas. Esse processo pode levar alguns instantes, dependendo do tamanho do arquivo e da quantidade de registros.
+4. O aplicativo processará o arquivo CSV e importará os registros de estudantes. Esse processo pode levar alguns instantes, dependendo do tamanho do arquivo e da quantidade de registros.
 
-5. Após a conclusão do processo de importação, uma mensagem de confirmação será exibida informando que os dados foram carregados com sucesso.
+5. Após a conclusão do processo de importação, uma mensagem de confirmação será exibida informando que os dados de estudantes foram carregados com sucesso.
 
-Pronto! Agora os dados dos estudantes e matérias cursadas foram importados para o aplicativo a partir do arquivo CSV.
+Agora os dados dos estudantes foram importados para o aplicativo a partir do arquivo CSV.
 
-> Certifique-se de que o arquivo CSV esteja corretamente formatado e contenha as informações corretas para garantir uma importação bem-sucedida.
+> Certifique-se de que o arquivo CSV de estudantes esteja corretamente formatado e contenha as informações corretas para garantir uma importação bem-sucedida.
 
-Essa funcionalidade é útil quando você precisa adicionar um grande número de registros de estudantes e matérias cursadas de uma só vez, economizando tempo e esforço no processo de inserção manual.
+# 8. Carregando Dados de Matérias Cursadas a partir de um CSV
+
+O aplicativo acadêmico também permite carregar dados de matérias cursadas por estudantes a partir de um arquivo CSV separado. Siga as instruções abaixo para utilizar essa funcionalidade:
+
+## 8.1 Preparando o Arquivo CSV de Matérias Cursadas
+Antes de carregar os dados, certifique-se de que o arquivo CSV de matérias cursadas esteja no formato correto e contenha as colunas necessárias. O arquivo CSV deve seguir as seguintes diretrizes:
+
+- Cada linha do arquivo representa uma matéria cursada por um estudante.
+- O arquivo deve conter as seguintes colunas: `
+
+matricula` (identificador do estudante) e `materia` (nome da matéria cursada).
+- Os valores devem estar separados por vírgulas.
+
+Aqui está um exemplo de como o arquivo CSV de matérias cursadas pode ser estruturado:
+
+```
+matricula,materia
+123456,Matemática
+123456,Química
+987654,Português
+987654,História
+```
+
+Certifique-se de que seu arquivo CSV de matérias cursadas esteja no formato adequado antes de prosseguir.
+
+## 8.2 Carregando Dados de Matérias Cursadas do CSV
+Para carregar os dados de matérias cursadas a partir do CSV, siga as etapas abaixo:
+
+1. No menu principal, clique na opção "Carregar CSV".
+
+2. Será exibida uma página onde você poderá selecionar o arquivo CSV de matérias cursadas a ser carregado. Clique no botão "Selecionar Arquivo" e escolha o arquivo CSV de matérias cursadas desejado em seu computador.
+
+3. Após selecionar o arquivo, clique no botão "Carregar" para iniciar o processo de importação dos dados de matérias cursadas.
+
+4. O aplicativo processará o arquivo CSV e importará os registros de matérias cursadas por estudantes. Esse processo pode levar alguns instantes, dependendo do tamanho do arquivo e da quantidade de registros.
+
+5. Após a conclusão do processo de importação, uma mensagem de confirmação será exibida informando que os dados de matérias cursadas foram carregados com sucesso.
+
+Agora os dados de matérias cursadas por estudantes foram importados para o aplicativo a partir do arquivo CSV.
+
+> Certifique-se de que o arquivo CSV de matérias cursadas esteja corretamente formatado e contenha as informações corretas para garantir uma importação bem-sucedida.
