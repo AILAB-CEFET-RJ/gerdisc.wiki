@@ -1,11 +1,11 @@
 * Melhorar a relação entre as propriedades de navegação do entity framework,
 
 * Criar telas faltantes no frontend, já existem os endpoint porém ainda falta as telas. 
-> algumas delas são: pagina de reset de senha, pagina de adicionar materias e CRUD de linhas de pesquisa
+Algumas delas são: pagina de reset de senha, pagina de adicionar materias e CRUD de linhas de pesquisa.
 
 * Adicionar validações mais especificas nos campos.
 
-* Adicionar validação na criação das entidades como não poder criar 2 alunos com o mesmo cpf.
+* Adicionar validação na criação das entidades, como não poder criar 2 alunos com o mesmo CPF.
 
 * Criar templates para o envio de email.
 
@@ -15,7 +15,7 @@
 
 * Criação de relatorios.
 
-* Melhorar mensagens de erros do back, talvez traduzilas para ficar mais claro.
+* Melhorar mensagens de erros do back, talvez traduzi-las para ficar mais claro.
 
 * Melhorar o mapeamento doque aparece nas tabelas.
 
