@@ -1,9 +1,9 @@
 # 1. Introdução
 
-Bem-vindo ao aplicativo acadêmico de gerenciamento do programa de pós-graduação! Este manual foi criado para ajudá-lo a compreender e utilizar todas as funcionalidades desta aplicação desenvolvida com tecnologia React. O aplicativo foi projetado para facilitar a gestão de estudantes, dissertações, projetos de pesquisa, extensões universitárias e outros recursos acadêmicos.
+Bem-vindo ao GERDISC, o site acadêmico de gerenciamento do programa de pós-graduação! Este manual foi criado para ajudá-lo a compreender e utilizar todas as funcionalidades desta aplicação desenvolvida com tecnologia React. O aplicativo foi projetado para facilitar a gestão de estudantes, dissertações, projetos de pesquisa, professores orientadores e outros recursos acadêmicos.
 
 ## 1.1 Visão Geral
-O objetivo principal deste aplicativo é proporcionar uma plataforma intuitiva e eficiente para o gerenciamento das atividades relacionadas ao programa de pós-graduação. Com o aplicativo, você pode adicionar, visualizar, editar e excluir informações sobre estudantes, dissertações, projetos de pesquisa, extensões universitárias e muito mais.
+O objetivo principal deste aplicativo é proporcionar uma plataforma intuitiva e eficiente para o gerenciamento das atividades relacionadas ao programa de pós-graduação. Com o aplicativo, você pode adicionar, visualizar, editar e excluir informações sobre estudantes, dissertações, projetos de pesquisa, professores e muito mais.
 
 ## 1.2 Requisitos
 Para utilizar este aplicativo, é necessário ter um navegador web moderno instalado em seu computador. Recomendamos a utilização das versões mais atualizadas dos navegadores Chrome, Firefox, Safari ou Edge para uma experiência otimizada.
