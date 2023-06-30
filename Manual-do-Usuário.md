@@ -10,23 +10,23 @@ Para utilizar este aplicativo, é necessário ter um navegador web moderno insta
 
 # 2. Primeiros Passos
 
-Nesta seção, iremos guiá-lo pelos primeiros passos no aplicativo acadêmico.
-6. O aplicativo estará disponível em seu navegador no endereço `https://spica.eic.cefet-rj.br/gerdisc/`.
+Nesta seção, iremos guiá-lo pelos primeiros passos no aplicativo acadêmico. O aplicativo estará disponível em seu navegador no endereço `https://spica.eic.cefet-rj.br/gerdisc/`.
 
 ## 2.1 Login no Sistema
 Para começar a utilizar o aplicativo, é necessário realizar o login no sistema com as credenciais de acesso fornecidas pelo administrador do programa de pós-graduação.
 
 1. Abra o seu navegador e acesse o endereço `https://spica.eic.cefet-rj.br/gerdisc/`.
 
-2. Na página inicial, clique na opção "Login" para acessar a página de autenticação.
+2. Insira o seu nome de usuário e senha nos campos fornecidos.
 
-3. Insira o seu nome de usuário e senha nos campos fornecidos.
+3. Clique no botão "Login" para efetuar o login no sistema.
 
-4. Clique no botão "Entrar" para efetuar o login no sistema.
-
-5. Após o login, você será redirecionado para o painel principal do aplicativo, onde poderá começar a utilizar todas as funcionalidades disponíveis.
+4. Após o login, você será redirecionado para o painel principal do aplicativo, onde poderá começar a utilizar todas as funcionalidades disponíveis.
 
 > É importante manter suas credenciais de acesso em segurança e não compartilhá-las com terceiros.
+
+![image](https://github.com/MLRG-CEFET-RJ/gerdisc/assets/66573166/05b20cb3-6a52-4c1d-89b0-ca05a0ae41d4)
+> Tela de Login
 
 Agora que você concluiu os primeiros passos, está pronto para explorar todas as funcionalidades do aplicativo acadêmico de gerenciamento do programa de
 
