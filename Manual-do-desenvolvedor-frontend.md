@@ -11,7 +11,7 @@ Estrutura de Diretórios:
    - Arquivos de imagens: Pasta contendo várias imagens usadas no aplicativo.
 4. `README.md`: Arquivo contendo informações sobre o aplicativo.
 5. `src`: Diretório raiz do código-fonte do aplicativo.
-   - `api`: Diretório contendo arquivos relacionados aos serviços de API.
+   - `_api`: Diretório contendo arquivos relacionados aos serviços de API.
      - Arquivos de serviço: Arquivos contendo lógica de acesso à API para diferentes entidades do aplicativo.
    - `App.css`: Arquivo de estilo CSS para o componente App.
    - `App.js`: Arquivo JavaScript contendo o componente principal do aplicativo.
@@ -21,8 +21,7 @@ Estrutura de Diretórios:
    - `enum_helpers.js`: Arquivo contendo funções de auxílio para enums.
    - `index.css`: Arquivo de estilo global do aplicativo.
    - `index.js`: Ponto de entrada do aplicativo, onde o React é inicializado.
-   - `logo.svg`: Arquivo SVG do logotipo do aplicativo.
-   - `pages`: Diretório contendo os componentes de cada página do aplicativo.
+   - `pages`: Diretório contendo os componentes de cada página do aplicativo agrupado por entidade.
      - Componentes de página individuais: Arquivos JavaScript e arquivos de estilo relacionados aos componentes de página.
    - `reportWebVitals.js`: Arquivo contendo funções para reportar métricas de desempenho.
    - `setupTests.js`: Arquivo contendo configurações para testes.
