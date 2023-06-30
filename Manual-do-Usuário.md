@@ -59,7 +59,7 @@ O aplicativo acadêmico oferece a visualização do perfil com informações det
 ![WhatsApp Image 2023-05-24 at 23 14 03 (1)](https://github.com/MLRG-CEFET-RJ/gerdisc/assets/66573166/d871b318-d23c-4443-a7a3-dc1db6d9d262)
 > Página de listagem de estudantes, onde se pode selecionar o estudante para visualizar seu perfil.
 
-![WhatsApp Image 2023-05-24 at 23 14 04 (1)](https://github.com/MLRG-CEFET-RJ/gerdisc/assets/66573166/746d3ad5-aa12-4619-9e87-31b01a98f9fd)
+![image](https://github.com/MLRG-CEFET-RJ/gerdisc/assets/66573166/45a51c6f-5fae-403e-92e2-59ddb69f05a2)
 > Página de visualização do perfil de estudante.
 
 ## 3.3 Editando Informações do Estudante
