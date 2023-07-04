@@ -22,3 +22,5 @@ Algumas delas são: pagina de reset de senha, pagina de adicionar materias e CRU
 * fazer logout de login.
 
 * Usuarios acessarem seu perfil.
+
+* Criação de testes unitários e de integração.
