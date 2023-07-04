@@ -178,16 +178,7 @@ O aplicativo acadêmico permite carregar dados de estudantes a partir de um arqu
 Antes de carregar os dados, certifique-se de que o arquivo CSV de estudantes esteja no formato correto e contenha as colunas necessárias. O arquivo CSV deve seguir as seguintes diretrizes:
 
 * Cada linha do arquivo representa um estudante com suas informações.
-* O arquivo deve conter as seguintes colunas: `nome`, `email`, `matricula` e outras informações relevantes.
 * Os valores devem estar separados por vírgulas.
-
-Aqui está um exemplo de como o arquivo CSV de estudantes pode ser estruturado:
-
-```
-nome,email,matricula
-João Silva,joao.silva@example.com,123456
-Maria Santos,maria.santos@example.com,987654
-```
 
 Certifique-se de que seu arquivo CSV de estudantes esteja no formato adequado antes de prosseguir.
 
@@ -213,19 +204,6 @@ Antes de carregar os dados, certifique-se de que o arquivo CSV de matérias curs
 
 * Cada linha do arquivo representa uma matéria cursada por um estudante.
 * O arquivo deve conter as seguintes colunas: `
-
-matricula` (identificador do estudante) e `materia` (nome da matéria cursada).
-* Os valores devem estar separados por vírgulas.
-
-Aqui está um exemplo de como o arquivo CSV de matérias cursadas pode ser estruturado:
-
-```
-matricula,materia
-123456,Matemática
-123456,Química
-987654,Português
-987654,História
-```
 
 Certifique-se de que seu arquivo CSV de matérias cursadas esteja no formato adequado antes de prosseguir.
 
