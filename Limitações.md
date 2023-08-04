@@ -23,42 +23,44 @@ Algumas delas são: pagina de adicionar materias e CRUD de linhas de pesquisa.
 
 * Criação de testes unitários e de integração.
 
-* Alterações sugeridas pela professora kele:
-PAINEL ALUNOS
-Retirar a hora:min:segundos dos campos Data de Defesa e Data de Qualificação, pois só precisamos da data. Estes campos precisam ficar invertidos. Primeiro é Qualificação e depois Defesa.
-No Perfil do Estudante devem aparecer todos os dados dele.
-Editar Estudante: não consegui editar os campos CPF, Matricula, Data de Matricula, Data de Entrada, Data de Nascimento. Não acontece nada ao clicar no botão Update. Quando permite clicar no botão, a atualização não é feita de fato.
-Trocar o nome ‘Criar Extensão’ para ‘Prorrogação’
-Ao Criar Dissertação, não aparece nenhuma mensagem, nem de sucesso e nem de erro. Não consigo ver em nenhum lugar se a dissertação e orientador e coorientador foram adicionados para o aluno (informações faltantes no Perfil do Estudante).
-Cadastro de novos alunos: 
-A ordem dos campos é: Matrícula, Edital, Nome, CPF, Sexo, E-mail, Data de Nascimento, Instituição de Formação, Tipo da Instituição, Curso, Área, Ano de Formado, Bolsa
-Faltaram os campos:  sexo, status do aluno e proficiência em inglês.
-Bolsa – o default é: Sem bolsa. Os demais nomes são grafados em maiúsculo: CEFET/RJ, CAPES, FAPERJ
-Não temos Data de Matrícula, e sim o número do edital e a Data de Entrada
-Corrigir a palavra Instituição de Graduação
-Área: as opções estão em inglês. As opções são: COMPUTAÇÃO, ENGENHARIA, EXATAS, HUMANAS, BIOLÓGICA
-Tipo de Instituição: PÚBLICA, PARTICULAR, CEFET/RJ
-Ao tentar cadastrar um Novo Estudante, quando clica em Submeter, aparece o erro Error while processing request. Pelo visto o erro é no CPF. Vocês colocaram validação no campo CPF? Quando inseri com CPF correto, o estudante foi adicionado, e quando inseria um número qualquer para um CPF, não. É necessário dar mensagens de erro. Mas a atualização, de fato, não acontece.
-PAINEL PROFESSORES
-Para padronização, a seta na coluna Opções deveria ir para o Perfil do Professor e não atualização
-Ter o botão de Editar Professor
-Ao clicar na seta e abrir a opção de Edição, os campos CPF e Matricula não permitiram atualização. Ao clicar no botão Update, parece que atualiza (volta para a página do perfil), mas não atualizou.
-Ao tentar cadastrar um Novo Professor, quando clica em Submeter, aparece o erro Error while processing request, mas insere. Pelo visto o erro é no CPF. Vocês colocaram validação no campo CPF? Mesma situação do item 8 da lista de alunos. 
+PAINEL ALUNOS:
+1. Retirar a hora:min:segundos dos campos Data de Defesa e Data de Qualificação, mantendo apenas a data. Inverter a ordem, primeiro é a Qualificação e depois a Defesa.
+2. Exibir todos os dados do estudante no Perfil do Estudante.
+3. Corrigir a edição do Estudante, permitindo a atualização dos campos CPF, Matrícula, Data de Matrícula, Data de Entrada e Data de Nascimento.
+4. Renomear 'Criar Extensão' para 'Prorrogação'.
+5. Ao criar uma Dissertação, exibir mensagens de sucesso ou erro e certificar-se de que as informações de dissertação, orientador e coorientador sejam adicionadas ao Perfil do Estudante.
+6. No cadastro de novos alunos, organizar os campos na seguinte ordem: Matrícula, Edital, Nome, CPF, Sexo, E-mail, Data de Nascimento, Instituição de Formação, Tipo da Instituição, Curso, Área, Ano de Formado, Bolsa.
+7. Adicionar campos faltantes: sexo, status do aluno e proficiência em inglês.
+8. Corrigir o default da opção Bolsa para "Sem bolsa" e grafar os outros nomes em maiúsculo: CEFET/RJ, CAPES, FAPERJ.
+9. Ajustar a nomenclatura "Instituição de Graduação".
+10. Corrigir as opções da Área, que devem estar em português: COMPUTAÇÃO, ENGENHARIA, EXATAS, HUMANAS, BIOLÓGICA.
+11. Ajustar as opções do Tipo de Instituição para: PÚBLICA, PARTICULAR, CEFET/RJ.
+12. Implementar validação no campo CPF durante o cadastro de um Novo Estudante, exibindo mensagens de erro em caso de CPF inválido.
+ 
+PAINEL PROFESSORES:
+1. Padronizar a seta na coluna "Opções" para redirecionar para o Perfil do Professor, em vez de atualizar.
+2. Adicionar botão de "Editar Professor".
+3. Permitir a atualização dos campos CPF e Matrícula na edição do Professor.
+4. Implementar validação no campo CPF durante o cadastro de um Novo Professor, exibindo mensagens de erro em caso de CPF inválido.
 
-PAINEL PESQUISADORES
-Não há opção para Editar Pesquisadores
-Ao criar novo Pesquisador, mesmas ocorrências como citado para Estudantes e Professores.
-PAINEL 	DISSERTAÇÕES
-Não há opção para Editar dissertações
-Não apresenta o nome do coorientador, caso exista
-PAINEL 	PROJETOS
-Por padronização, ao clicar na seta do menu Opções deveria ser o Perfil do Projeto. No lugar, abre-se um campo de atualização. Nesse campo (Editar Projeto – que está faltando), o botão é Update (Atualizar) e não Submit.
-PAINEL 	EXTENSÕES
-Não há botão para Editar Extensões
-PAINEL 	CSV
-O que se espera nesse csv? Quais campos/painel ele vai carregar?
-USUÁRIOS DO SISTEMA
-Faltou botão adicionar/atualizar/excluir usuários do sistema
+PAINEL PESQUISADORES:
+1. Adicionar opção para "Editar Pesquisadores".
+2. Implementar validação no campo CPF durante o cadastro de um Novo Pesquisador, exibindo mensagens de erro em caso de CPF inválido.
 
+PAINEL DISSERTAÇÕES:
+1. Adicionar opção para "Editar Dissertações".
+2. Exibir o nome do coorientador, caso exista.
 
+PAINEL PROJETOS:
+1. Padronizar a seta no menu "Opções" para redirecionar para o Perfil do Projeto, em vez de abrir um campo de atualização. No campo de "Editar Projeto", utilizar o botão "Update" (Atualizar) em vez de "Submit" (Enviar).
 
+PAINEL EXTENSÕES:
+1. Adicionar botão para "Editar Extensões".
+
+PAINEL CSV:
+1. Definir os campos/painel que serão carregados no arquivo CSV.
+
+USUÁRIOS DO SISTEMA:
+1. Adicionar botão para adicionar/atualizar/excluir usuários do sistema.
+
+Essas são as alterações sugeridas pela professora Kele para aprimorar o projeto. Certifique-se de implementá-las para melhorar a funcionalidade e a usabilidade do sistema.
